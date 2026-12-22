@@ -1,10 +1,4 @@
-
-/* =================================
-   MOBILE RESPONSIVE HERO FIX
-   ================================= */
-
 @media (max-width: 650px) {
-
   .hero {
     background-size: cover;
     background-position: 65% center;
@@ -30,12 +24,9 @@
   .hero-index {
     right: 4vw;
   }
-
 }
 
-/* Extra small mobile screens */
 @media (max-width: 380px) {
-
   .hero {
     background-position: 68% center;
   }
@@ -47,5 +38,4 @@
   .hero-video-wrap {
     width: 115px;
   }
-
 }
